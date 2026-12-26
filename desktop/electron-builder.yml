@@ -1,0 +1,40 @@
+appId: studio.zulix.flow
+productName: ZULIX FLOW
+copyright: Copyright © 2026 ZULIX
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**
+  - package.json
+  - "!node_modules/**"
+asar: true
+compression: normal
+electronLanguages: [en-US]
+electronFuses:
+  runAsNode: false
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  onlyLoadAppFromAsar: true
+win:
+  target: [{ target: nsis, arch: [x64] }]
+  icon: assets/icon.ico
+  executableName: ZULIX FLOW
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: false
+  allowToChangeInstallationDirectory: false
+  license: LICENSE.txt
+  include: build/installer.nsh
+  installerIcon: assets/icon.ico
+  uninstallerIcon: assets/icon.ico
+  installerSidebar: build/installerSidebar.bmp
+  uninstallerSidebar: build/uninstallerSidebar.bmp
+  installerHeader: build/installerHeader.bmp
+  createDesktopShortcut: always
+  createStartMenuShortcut: true
+  shortcutName: ZULIX FLOW
+  uninstallDisplayName: ZULIX FLOW
+  deleteAppDataOnUninstall: false
+  artifactName: ZULIX-FLOW-Setup-x64.${ext}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self'">
+<title>ZULIX FLOW</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#0d1117;color:#e6edf3;font-family:"Segoe UI",system-ui,sans-serif;user-select:none;-webkit-app-region:drag}
+  body{display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(420px 260px at 50% 30%,rgba(47,129,247,.22),transparent 70%),#0d1117;animation:fade .35s ease both;border:1px solid #232b36;box-sizing:border-box}
+  img{width:92px;height:92px;animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+  h1{font-size:24px;letter-spacing:.28em;margin:18px 0 4px;padding-left:.28em;animation:rise .7s .08s both}
+  p{margin:0;color:#8b949e;font-size:12px}
+  .bar{width:240px;height:3px;background:#21262d;border-radius:3px;margin:30px 0 12px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2f81f7,#6cc6ff);transition:width .3s ease}
+  footer{position:absolute;bottom:14px;font-size:11px;color:#57606a}
+  @keyframes fade{from{opacity:0}}
+  @keyframes rise{from{opacity:0;transform:translateY(10px) scale(.96)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+  <img src="icon.png" alt="">
+  <h1>ZULIX FLOW</h1>
+  <p>Everything Flows. Development Simplified.</p>
+  <div class="bar"><i id="bar"></i></div>
+  <p id="status" role="status">Initializing ZULIX FLOW...</p>
+  <footer id="version"></footer>
+  <script src="splash.js"></script>
+</body>
+</html>

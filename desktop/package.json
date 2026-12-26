@@ -1,0 +1,41 @@
+{
+  "name": "zulix-flow",
+  "productName": "ZULIX FLOW",
+  "version": "1.0.0",
+  "description": "Everything Flows. Development Simplified.",
+  "author": "ZULIX",
+  "license": "MIT",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/test.mjs",
+    "start": "npm run build && electron .",
+    "dist": "npm run typecheck && npm test && npm run build && electron-builder --win nsis --x64 --publish never"
+  },
+  "devDependencies": {
+    "@codemirror/lang-javascript": "^6.2.5",
+    "@codemirror/lang-json": "^6.0.2",
+    "@codemirror/lang-python": "^6.2.1",
+    "@codemirror/lang-xml": "^6.1.0",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/theme-one-dark": "^6.1.3",
+    "@codemirror/view": "^6.44.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "codemirror": "^6.0.2",
+    "diff": "^10.0.1",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "fast-xml-parser": "^5.12.2",
+    "jsonc-parser": "^3.3.1",
+    "lucide-react": "^1.96.0",
+    "playwright-core": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3",
+    "xml-formatter": "^3.8.1"
+  }
+}
